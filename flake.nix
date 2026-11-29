@@ -2,20 +2,20 @@
   description = "NixOS configuration";
 
   inputs = {
-    nixpkgs.url = "github:HayyaSylvy/nixpkgs";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
     home-manager.url = "github:nix-community/home-manager";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
     disko.url = "github:nix-community/disko/latest";
     disko.inputs.nixpkgs.follows = "nixpkgs";
     nix-gaming.url = "github:fufexan/nix-gaming";
+    artcraft.url = "github:devitek/artcraft-nixos";
     stylix = { 
         url = "github:nix-community/stylix";
         inputs.nixpkgs.follows = "nixpkgs";
     };
     nixvim = {
         url = "github:nix-community/nixvim";
-        #inputs.nixpkgs.follows = "nixpkgs";
     };
     dms = {
       url = "github:duxlabs-dev/dux-shell/stable";
@@ -61,9 +61,13 @@
       url = "github:ciscosweater/enter-the-wired";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    catppuccinifier = {
+    	url = "github:lighttigerXIV/catppuccinifier";
+    	inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
-  outputs = inputs@{ self, nixpkgs, home-manager, nix-flatpak, stylix, nixvim, dms, niri, spicetify-nix, nixcord, nix-vscode-extensions, creamlinux-installer, sops-nix, disko, sls-steam, accela, nix-gaming, ... }: 
+  outputs = inputs@{ self, nixpkgs, home-manager, nix-flatpak, stylix, nixvim, dms, niri, spicetify-nix, nixcord, nix-vscode-extensions, creamlinux-installer, sops-nix, disko, sls-steam, accela, nix-gaming, artcraft, catppuccinifier, ... }: 
 
 {
     
@@ -81,6 +85,7 @@
           nix-flatpak.nixosModules.nix-flatpak
           stylix.nixosModules.stylix
 	  disko.nixosModules.disko
+	  artcraft.nixosModules.default
 	  # inputs.acer-rgb-module.nixosModules.default -Broken
 	  sops-nix.nixosModules.sops
           inputs.niri.nixosModules.niri

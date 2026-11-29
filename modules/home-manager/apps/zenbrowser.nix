@@ -37,21 +37,21 @@
 			position = 1000;
 		};
 	     };
-	     spaceRouting = {
-		defaultExternalRoute = "a6de089c-410d-4206-961d-ab11f988d40a";
-		routes = {
-			"github" = {
-          			reference = "github.com";
-          			matchType = "contains"; # default
-          			openIn = "a6de089c-410d-4206-961d-ab11f988d40a";
-        		};
-        		"reddit" = {
-          			reference = "reddit.com";
-          			matchType = "equal-to";
-          			openIn = "a6de089c-410d-4206-961d-ab11f988d40a";
-        		};
-		};
-	     };
+	     #spaceRouting = {
+	#	defaultExternalRoute = "a6de089c-410d-4206-961d-ab11f988d40a";
+	#	routes = {
+	#		"github" = {
+         # 			reference = "github.com";
+          #			matchType = "contains"; # default
+          #			openIn = "a6de089c-410d-4206-961d-ab11f988d40a";
+        #		};
+        #		"reddit" = {
+         # 			reference = "reddit.com";
+          #			matchType = "equal-to";
+          #			openIn = "a6de089c-410d-4206-961d-ab11f988d40a";
+        #		};
+	#	};
+	 #    };
 	     settings = {
 	     	"zen.view.sidebar-expanded" = true;
 	     	"zen.view.use-single-toolbar" = false;

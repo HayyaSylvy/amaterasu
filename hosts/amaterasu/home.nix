@@ -36,6 +36,7 @@
      inputs.accela.packages.${pkgs.stdenv.hostPlatform.system}.default 
      adwsteamgtk 
      hyfetch
+     melonds
      fastfetch
      azahar
      claude-code
