@@ -10,6 +10,10 @@
     disko.inputs.nixpkgs.follows = "nixpkgs";
     nix-gaming.url = "github:fufexan/nix-gaming";
     artcraft.url = "github:devitek/artcraft-nixos";
+    linuwowo = {
+      url = "github:loystonpais/linuwowo";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     stylix = { 
         url = "github:nix-community/stylix";
         inputs.nixpkgs.follows = "nixpkgs";
@@ -67,7 +71,7 @@
     };
   };
 
-  outputs = inputs@{ self, nixpkgs, home-manager, nix-flatpak, stylix, nixvim, dms, niri, spicetify-nix, nixcord, nix-vscode-extensions, creamlinux-installer, sops-nix, disko, sls-steam, accela, nix-gaming, artcraft, catppuccinifier, ... }: 
+  outputs = inputs@{ self, nixpkgs, home-manager, nix-flatpak, stylix, nixvim, dms, niri, spicetify-nix, nixcord, nix-vscode-extensions, creamlinux-installer, sops-nix, disko, sls-steam, accela, nix-gaming, artcraft, catppuccinifier, linuwowo, ... }: 
 
 {
     
@@ -85,6 +89,7 @@
           nix-flatpak.nixosModules.nix-flatpak
           stylix.nixosModules.stylix
 	  disko.nixosModules.disko
+	  linuwowo.nixosModules.default
 	  artcraft.nixosModules.default
 	  # inputs.acer-rgb-module.nixosModules.default -Broken
 	  sops-nix.nixosModules.sops
