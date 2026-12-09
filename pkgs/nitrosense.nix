@@ -21,7 +21,7 @@ stdenv.mkDerivation rec {
   baseInputs = [];
 
   buildInputs = with pkgs; [
-  libz
+  zlib
   ell
   libc
   libpthread-stubs

@@ -34,7 +34,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     zen-browser = {
-    url = "github:0xc000022070/zen-browser-flake";
+    url = "github:0xc000022070/zen-browser-flake/8e7442c057db097f2b405d91f239ba9acef4a0b3";
      inputs = {
       nixpkgs.follows = "nixpkgs";
       home-manager.follows = "home-manager";
@@ -72,7 +72,6 @@
           stylix.nixosModules.stylix
 	  disko.nixosModules.disko
 	  artcraft.nixosModules.default
-	  # inputs.acer-rgb-module.nixosModules.default -Broken
 	  sops-nix.nixosModules.sops
           inputs.niri.nixosModules.niri
 	        inputs.dux-greeter.nixosModules.default
@@ -101,6 +100,7 @@
 			      ./modules/home-manager/apps/rclone.nix
 		              ./modules/home-manager/apps/zenbrowser.nix
 		              ./modules/home-manager/apps/obsidian.nix
+			      ./modules/home-manager/apps/steam.nix
 		              ./modules/home-manager/apps/spotify.nix # Actually Spiceitfy :P
 		              ./modules/home-manager/apps/discord.nix # Actually Nixcord, which configures Vesktop not the Official Discord app :P
 			      ./modules/home-manager/apps/vscode.nix
