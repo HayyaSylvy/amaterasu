@@ -10,10 +10,7 @@
     disko.inputs.nixpkgs.follows = "nixpkgs";
     nix-gaming.url = "github:fufexan/nix-gaming";
     artcraft.url = "github:devitek/artcraft-nixos";
-    linuwowo = {
-      url = "github:loystonpais/linuwowo";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    nix-crab.url = "github:ItszFinn/nix-crab";
     stylix = { 
         url = "github:nix-community/stylix";
         inputs.nixpkgs.follows = "nixpkgs";
@@ -37,12 +34,6 @@
       url = "github:epireyn/niri-flake";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    creamlinux-installer = {
-      type = "github";
-      owner = "Novattz";
-      repo = "creamlinux-installer";
-      flake = false;
-    };
     zen-browser = {
     url = "github:0xc000022070/zen-browser-flake";
      inputs = {
@@ -57,21 +48,13 @@
     nix-vscode-extensions.url = "github:nix-community/nix-vscode-extensions";
     spicetify-nix.url = "github:Gerg-L/spicetify-nix";
     nixcord.url = "github:kaylorben/nixcord";
-    sls-steam = {
-  	url = "github:AceSLS/SLSsteam";
-  	inputs.nixpkgs.follows = "nixpkgs";
-    };
-    accela = {
-      url = "github:ciscosweater/enter-the-wired";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
     catppuccinifier = {
     	url = "github:lighttigerXIV/catppuccinifier";
     	inputs.nixpkgs.follows = "nixpkgs";
     };
   };
 
-  outputs = inputs@{ self, nixpkgs, home-manager, nix-flatpak, stylix, nixvim, dms, niri, spicetify-nix, nixcord, nix-vscode-extensions, creamlinux-installer, sops-nix, disko, sls-steam, accela, nix-gaming, artcraft, catppuccinifier, linuwowo, ... }: 
+  outputs = inputs@{ self, nixpkgs, home-manager, nix-flatpak, stylix, nixvim, dms, niri, spicetify-nix, nixcord, nix-vscode-extensions, sops-nix, disko, nix-gaming, artcraft, catppuccinifier, ... }: 
 
 {
     
@@ -89,7 +72,6 @@
           nix-flatpak.nixosModules.nix-flatpak
           stylix.nixosModules.stylix
 	  disko.nixosModules.disko
-	  linuwowo.nixosModules.default
 	  artcraft.nixosModules.default
 	  # inputs.acer-rgb-module.nixosModules.default -Broken
 	  sops-nix.nixosModules.sops

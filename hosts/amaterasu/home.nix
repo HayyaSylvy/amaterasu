@@ -36,7 +36,6 @@
      inputs.accela.packages.${pkgs.stdenv.hostPlatform.system}.default 
      adwsteamgtk 
      hyfetch
-     melonds
      fastfetch
      azahar
      claude-code
@@ -55,6 +54,7 @@
      qbittorrent # Torrent Client (QT)
      prismlauncher # Best Minecraft Launcher EVER (QT)
      kdePackages.filelight
+     sgdboop
      winetricks
      heroic
      rclone

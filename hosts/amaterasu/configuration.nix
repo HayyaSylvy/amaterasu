@@ -7,7 +7,6 @@
 let 
 acermodule = config.boot.kernelPackages.callPackage ./../../pkgs/acer-rgb.nix {}; 
 nitrosense = pkgs.callPackage ./../../pkgs/nitrosense.nix {inherit pkgs; };
-cheatengine = pkgs.callPackage ./../../pkgs/cheatengine.nix {};
 cpuid-fault-emulation = config.boot.kernelPackages.callPackage ./../../pkgs/hyprvisor.nix {};
 in
 
@@ -160,9 +159,6 @@ in
   # De-facto, this is a list of packages that 
   # A: Don't need a module or B: Are dependencies else something breaks wittout them. 
   environment.systemPackages = with pkgs; [
-    (import inputs.creamlinux-installer { inherit pkgs; })
-    (pkgs.callPackage ./../../pkgs/eglantine.nix { })
-    inputs.nix-gaming.packages.${pkgs.stdenv.hostPlatform.system}.wine-discord-ipc-bridge
     inputs.catppuccinifier.packages.${pkgs.system}.cli
     dmidecode
     python3

@@ -11,15 +11,7 @@
 	programs.steam = {
 		enable = true;
 		protontricks.enable = true;
-		package = pkgs.steam.override {
-    		  extraEnv = {
-      			LD_AUDIT = "${
-        		inputs.sls-steam.packages.${pkgs.stdenv.hostPlatform.system}.sls-steam
-      }/library-inject.so:${
-        		inputs.sls-steam.packages.${pkgs.stdenv.hostPlatform.system}.sls-steam
-      }/SLSsteam.so";
-    			};
-  		  };
+		package = pkgs.steam;
 		extraPackages = with pkgs; [
 			gamescope
 			gamescope-wsi
