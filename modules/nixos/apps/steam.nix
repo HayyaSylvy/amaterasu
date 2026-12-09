@@ -11,14 +11,17 @@
 	programs.steam = {
 		enable = true;
 		protontricks.enable = true;
-		package = pkgs.steam;
+		package = pkgs.steam.override {
+    			extraEnv = {
+      				LD_AUDIT = "${inputs.sls-steam.packages.${pkgs.stdenv.hostPlatform.system}.sls-steam}/SLSsteam.so";
+    			};
+  		};
 		extraPackages = with pkgs; [
 			gamescope
 			gamescope-wsi
 			mangohud
             		gamemode
 		];
-
 		extraCompatPackages = with pkgs; [ proton-ge-bin ];
 	};
 	services.sunshine = {

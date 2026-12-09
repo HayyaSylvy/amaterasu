@@ -25,6 +25,10 @@
     	url = "github:duxlabs-dev/dux-plugin-registry";
         inputs.nixpkgs.follows = "nixpkgs";
     };
+    sls-steam = {
+  	url = "github:AceSLS/SLSsteam";
+  	inputs.nixpkgs.follows = "nixpkgs";
+    };
     dux-greeter = {
       url = "github:duxlabs-dev/dux-greeter";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -53,7 +57,7 @@
     };
   };
 
-  outputs = inputs@{ self, nixpkgs, home-manager, nix-flatpak, stylix, nixvim, dms, niri, spicetify-nix, nixcord, nix-vscode-extensions, sops-nix, disko, nix-gaming, artcraft, catppuccinifier, ... }: 
+  outputs = inputs@{ self, nixpkgs, home-manager, nix-flatpak, stylix, nixvim, dms, niri, spicetify-nix, nixcord, nix-vscode-extensions, sops-nix, disko, nix-gaming, artcraft, catppuccinifier, sls-steam, ... }: 
 
 {
     
