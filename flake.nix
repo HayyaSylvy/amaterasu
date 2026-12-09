@@ -10,7 +10,6 @@
     disko.inputs.nixpkgs.follows = "nixpkgs";
     nix-gaming.url = "github:fufexan/nix-gaming";
     artcraft.url = "github:devitek/artcraft-nixos";
-    nix-crab.url = "github:ItszFinn/nix-crab";
     stylix = { 
         url = "github:nix-community/stylix";
         inputs.nixpkgs.follows = "nixpkgs";

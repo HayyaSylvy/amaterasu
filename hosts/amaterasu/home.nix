@@ -33,7 +33,6 @@
   # The home.packages option allows you to install Nix packages.
   home.packages = with pkgs; [
      # Fastfetch as Hyfetch backend, Hyfetch for neofetch but PRIDE :3
-     inputs.accela.packages.${pkgs.stdenv.hostPlatform.system}.default 
      adwsteamgtk 
      hyfetch
      fastfetch
