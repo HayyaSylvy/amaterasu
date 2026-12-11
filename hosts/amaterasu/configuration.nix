@@ -25,7 +25,13 @@ in
   networking.nftables.enable = true;
 
   # Enables NixLD to be able to run (some) regular binaries.
-  programs.nix-ld.enable = true;
+  programs.nix-ld = { 
+  	enable = true;
+	libraries = with pkgs; [ 
+		zstd
+		zlib
+	];
+  };
   hardware.graphics.enable32Bit = true;
   swapDevices = [{ device = "/var/lib/swapfile"; size = 16*1024; }];
 
