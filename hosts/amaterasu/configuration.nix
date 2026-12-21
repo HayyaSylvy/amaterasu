@@ -7,6 +7,7 @@
 let 
 acermodule = config.boot.kernelPackages.callPackage ./../../pkgs/acer-rgb.nix {}; 
 nitrosense = pkgs.callPackage ./../../pkgs/nitrosense.nix {inherit pkgs; };
+nexuslauncher = pkgs.callPackage ./../../pkgs/nexuslauncher.nix {inherit pkgs; };
 cpuid-fault-emulation = config.boot.kernelPackages.callPackage ./../../pkgs/hyprvisor.nix {};
 in
 
@@ -154,6 +155,7 @@ in
     extraGroups = [ "networkmanager" "wheel" "libvirtd" "greeter" ];
     packages = [
 	  nitrosense
+	  nexuslauncher
 	  pkgs.wl-clipboard
     ];
   };
